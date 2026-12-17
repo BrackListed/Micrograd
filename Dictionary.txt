@@ -1,0 +1,19 @@
+Backpropagation - How a program learns from its mistakes. It goes from the final answer and traces back to earlier steps, and adjusts numbers from those earlier steps to get closer to the right answer. This process computes a gradient.
+Because in ML gradient is how fast the error changes when you adjust a weight from one value to another. (High mistake) -> (Zero mistake)
+
+Forward Pass - The program takes an input to do math with stored numbers called weights and then outputs a guess(prediction)
+
+Scalar: A single standalone number(like 7 or 2.0)
+Weight: A number inside a model that the program changes to get better guesses, a scalar can go inside a weight.
+
+Derivative: If you slightly increase whichever point in a parabola(x) or a by h, with what sensitivity does the function respond? Where is the slope | f(a + h)
+
+Differentiate: Find the derivative by bringing the exponent down to multiply then  subtracting 1 from the exponent
+
+3x^2 - 4x + 5 -> 3x^1 * 2 = 6x
+-4x -> -4x^0 * 1 -> -4(1) * 1 -> -4
++5 -> +5(nothing changes, +5 doesn't change even if x changes, it's a constant, SO IT BECOMES 0)
+Giving the derivative:
+Say x = 3
+6(3) -> 18
+18 - 4 = 14
